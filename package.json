@@ -1,0 +1,19 @@
+{
+  "name": "dustfront",
+  "version": "1.0.0",
+  "description": "Compact C&C-style RTS for the browser: authoritative Node.js server, procedural pixel art, LAN play vs bots.",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test",
+    "simulate": "node scripts/simulate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "MIT"
+}
